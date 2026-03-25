@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <title>Selling Shoes Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>👟 ការលក់ស្បែកជើងតាមអនឡាយ</h1>
+        <button onclick="toggleCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </header>
+
+    <section class="products">
+        <div class="product">
+            <img src="https://www.xingzirain.com/" alt="Nike Shoes">
+            <h3>Nike Sport</h3>
+            <p>$50</p>
+            <button onclick="addToCart('Nike Sport', 50)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://m.khmer24.com/" alt="Adidas Shoes">
+            <h3>Adidas Run</h3>
+            <p>$60</p>
+            <button onclick="addToCart('Adidas Run', 60)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://www.xingzirain.com/" alt="Puma Shoes">
+            <h3>Puma Classic</h3>
+            <p>$45</p>
+            <button onclick="addToCart('Puma Classic', 45)">Add to Cart</button>
+        </div>
+    </section>
+
+    <div class="cart" id="cart">
+        <h2>🛍️ Shopping Cart</h2>
+        <ul id="cart-items"></ul>
+        <h3>Total: $<span id="total">0</span></h3>
+        <button onclick="clearCart()">Clear Cart</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
